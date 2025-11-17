@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "TrafficControlSCADA",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "traffic_scada::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-traffic_scada-Debug-5f7dc14750eaa3159fd6.json",
+					"name" : "traffic_scada",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "traffic_scada_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-traffic_scada_autogen-Debug-3c7cee5986c182287df5.json",
+					"name" : "traffic_scada_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "traffic_scada_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-traffic_scada_autogen_timestamp_deps-Debug-a55a755dc8317ddabeb7.json",
+					"name" : "traffic_scada_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/aiot106/TrafficControlSCADA/build/Desktop_Qt_6_9_1-Debug",
+		"source" : "/home/aiot106/TrafficControlSCADA"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

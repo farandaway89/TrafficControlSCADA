@@ -1,0 +1,17 @@
+# ninja log v6
+0	212	1761017525762922714	traffic_scada_autogen/timestamp	1f97684c2eeff68
+0	212	1761017525762922714	traffic_scada_autogen/mocs_compilation.cpp	1f97684c2eeff68
+0	212	1761017525762922714	/home/aiot106/TrafficControlSCADA/build/Desktop_Qt_6_9_1-Debug/traffic_scada_autogen/timestamp	1f97684c2eeff68
+0	212	1761017525762922714	/home/aiot106/TrafficControlSCADA/build/Desktop_Qt_6_9_1-Debug/traffic_scada_autogen/mocs_compilation.cpp	1f97684c2eeff68
+213	1900	1761017525768312661	CMakeFiles/traffic_scada.dir/traffic_scada_autogen/mocs_compilation.cpp.o	71b59dd859bcf0b2
+214	1925	1761017525768922686	CMakeFiles/traffic_scada.dir/main.cpp.o	b75ddc34c4a0296e
+214	2481	1761017525769591498	CMakeFiles/traffic_scada.dir/mainwindow_minimal.cpp.o	71398a720a757d98
+2481	2868	1761017528035912077	traffic_scada	44b4501a7c33e9d
+3	219	1761021310962485353	traffic_scada_autogen/timestamp	1f97684c2eeff68
+3	219	1761021310962485353	traffic_scada_autogen/mocs_compilation.cpp	1f97684c2eeff68
+3	219	1761021310962485353	/home/aiot106/TrafficControlSCADA/build/Desktop_Qt_6_9_1-Debug/traffic_scada_autogen/timestamp	1f97684c2eeff68
+3	219	1761021310962485353	/home/aiot106/TrafficControlSCADA/build/Desktop_Qt_6_9_1-Debug/traffic_scada_autogen/mocs_compilation.cpp	1f97684c2eeff68
+220	1881	1761021310967152188	CMakeFiles/traffic_scada.dir/traffic_scada_autogen/mocs_compilation.cpp.o	71b59dd859bcf0b2
+220	1933	1761021310967576340	CMakeFiles/traffic_scada.dir/main.cpp.o	b75ddc34c4a0296e
+220	2470	1761021310967784767	CMakeFiles/traffic_scada.dir/mainwindow_minimal.cpp.o	71398a720a757d98
+2470	2857	1761021313216476845	traffic_scada	44b4501a7c33e9d

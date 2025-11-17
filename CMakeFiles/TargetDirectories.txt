@@ -1,0 +1,5 @@
+/home/aiot106/TrafficControlSCADA/CMakeFiles/traffic_scada.dir
+/home/aiot106/TrafficControlSCADA/CMakeFiles/edit_cache.dir
+/home/aiot106/TrafficControlSCADA/CMakeFiles/rebuild_cache.dir
+/home/aiot106/TrafficControlSCADA/CMakeFiles/traffic_scada_autogen_timestamp_deps.dir
+/home/aiot106/TrafficControlSCADA/CMakeFiles/traffic_scada_autogen.dir
