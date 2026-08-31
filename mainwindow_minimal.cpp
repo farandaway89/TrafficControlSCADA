@@ -10,6 +10,7 @@
 #include <QSqlDatabase>
 #include <QSqlQuery>
 #include <QSqlError>
+#include <cmath>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent), emergencyMode(false), autoMode(true), currentCycle(0), 
@@ -1017,6 +1018,34 @@ void MainWindow::updateTrafficData()
     for (int i = 1; i <= 3; i++) {
         trafficVolumes[i] = QRandomGenerator::global()->bounded(0, 100);
         efficiencyScores[i] = QRandomGenerator::global()->bounded(70, 95);
+    }
+
+    // AI 이상탐지: 교차로별 최근 교통량 이동 윈도우 기반 z-score 계산
+    const int historyWindow = 20;
+    for (int i = 1; i <= 3; i++) {
+        QList<int> &history = trafficHistory[i];
+        history.append(trafficVolumes[i]);
+        if (history.size() > historyWindow) history.removeFirst();
+
+        if (history.size() >= 8) {
+            double sum = 0;
+            for (int v : history) sum += v;
+            double mean = sum / history.size();
+
+            double sqSum = 0;
+            for (int v : history) sqSum += (v - mean) * (v - mean);
+            double stdDev = std::sqrt(sqSum / history.size());
+
+            double zScore = stdDev > 0.001 ? (trafficVolumes[i] - mean) / stdDev : 0;
+
+            if (std::abs(zScore) > 2.0) {
+                QString msg = QString("[AI 이상탐지] 교통량 급변 감지 (z-score=%1, 현재=%2, 최근평균=%3)")
+                                  .arg(zScore, 0, 'f', 2)
+                                  .arg(trafficVolumes[i])
+                                  .arg(mean, 0, 'f', 1);
+                addAlert("Warning", QString("Intersection %1").arg(i), msg);
+            }
+        }
     }
     
     // Update traffic data table

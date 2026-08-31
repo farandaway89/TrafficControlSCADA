@@ -160,6 +160,7 @@ private:
     QMap<int, QMap<QString, QString>> intersectionStates;
     QMap<int, int> trafficVolumes;
     QMap<int, double> efficiencyScores;
+    QMap<int, QList<int>> trafficHistory; // AI 이상탐지용 최근 교통량 이력
     
     // Current state
     bool manualModeActive;
